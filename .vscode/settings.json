@@ -1,0 +1,6 @@
+{
+    "CMAKE_PREFIX_PATH": "/home/alex/Qt/6.12.1/gcc_64",
+    "cmake.options.statusBarVisibility": "visible",
+    "cmake.buildDirectory": "${workspaceFolder}/builds/${buildKit}/${buildType}",
+    "cmake.cmakePath": "/home/alex/Qt/Tools/CMake/bin/cmake"
+}
